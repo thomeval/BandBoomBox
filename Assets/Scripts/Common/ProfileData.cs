@@ -31,6 +31,7 @@ public class ProfileData
     public bool AutoPlayEnabled { get; set; } = false;
     public bool SeenEnding { get; set; } = false;
     public List<string> FavouriteSongs { get; set; } = new();
+    public AutoPlaySkillLevel AutoPlaySkillLevel { get; set; } = AutoPlaySkillLevel.None;
 
     public PlayerScore GetPlayerHighScore(string songId, int songVersion, Difficulty difficulty, string chartGroup)
     {

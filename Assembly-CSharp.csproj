@@ -160,7 +160,6 @@
     <Compile Include="Assets\Scripts\Common\ExpMeter.cs" />
     <Compile Include="Assets\Scripts\ChartEditor\ChartEditorAutoSaver.cs" />
     <Compile Include="Assets\Scripts\ChartEditor\ChartEditorNoteTransformer.Lookups.cs" />
-    <Compile Include="Assets\Scripts\Gameplay\AutoPlayManager.cs" />
     <Compile Include="Assets\Scripts\NetworkPlayMenu\Submenus\NetPlayHostSubmenu.cs" />
     <Compile Include="Assets\Scripts\Common\PlayerSongSelectFrame.cs" />
     <Compile Include="Assets\Scripts\Credits\SongCreditsArtist.cs" />
@@ -204,6 +203,7 @@
     <Compile Include="Assets\Scripts\SongSelect\DifficultyDisplay.cs" />
     <Compile Include="Assets\Scripts\Input\ControlsChangedArgs.cs" />
     <Compile Include="Assets\Scripts\SongEditor\Pages\EditorMeasureTimePage.cs" />
+    <Compile Include="Assets\Scripts\AutoPlay\AutoPlayHitProvider.cs" />
     <Compile Include="Assets\Scripts\Notes\NoteBase.cs" />
     <Compile Include="Assets\Scripts\Input\InputManager.cs" />
     <Compile Include="Assets\Scripts\MainMenu\MainMenuManager.cs" />
@@ -285,6 +285,7 @@
     <Compile Include="Assets\Scripts\Input\SectionJudgeResult.cs" />
     <Compile Include="Assets\Scripts\Input\DeviationResult.cs" />
     <Compile Include="Assets\Scripts\SongSelect\DifficultyDisplayItem.cs" />
+    <Compile Include="Assets\Scripts\AutoPlay\AutoPlaySkillLevel.cs" />
     <Compile Include="Assets\Scripts\SongSelect\SongList.cs" />
     <Compile Include="Assets\Scripts\Common\Menu.cs" />
     <Compile Include="Assets\Scripts\Common\LaneOrderProvider.cs" />
@@ -300,6 +301,7 @@
     <Compile Include="Assets\Scripts\Notes\RegionMarker.cs" />
     <Compile Include="Assets\Scripts\PlayerJoin\ProfileListItem.cs" />
     <Compile Include="Assets\Scripts\PlayerJoin\PlayerJoinFrame.cs" />
+    <Compile Include="Assets\Scripts\AutoPlay\AutoPlayManager.cs" />
     <Compile Include="Assets\Scripts\Songs\SongChart.cs" />
     <Compile Include="Assets\SpriteScaler.cs" />
     <Compile Include="Assets\Scripts\NetPlay\GameplayStateValuesDto.cs" />

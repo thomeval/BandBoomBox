@@ -198,10 +198,10 @@ public class HitJudge
 
     public HitResult GetHitResult(float deviation, int player, Difficulty difficulty, int lane, NoteType noteType, NoteClass noteClass)
     {
-        return GetHitResult(deviation, player, difficulty, lane, noteType, noteClass, false, false);
+        return GetHitResult(deviation, player, difficulty, lane, noteType, noteClass, false, AutoPlaySkillLevel.None);
     }
 
-    public HitResult GetHitResult(float deviation, int player, Difficulty difficulty, int lane, NoteType noteType, NoteClass noteClass, bool allowCrit, bool autoPlayEnabled)
+    public HitResult GetHitResult(float deviation, int player, Difficulty difficulty, int lane, NoteType noteType, NoteClass noteClass, bool allowCrit, AutoPlaySkillLevel autoPlaySkillLevel)
     {
         var result = new HitResult();
         var value = NoteUtils.GetNoteValue(noteType, noteClass);
@@ -219,7 +219,7 @@ public class HitJudge
             result.DeviationResult = DeviationResult.NotHit;
         }
 
-        judgeResult = ForceAutoPlayJudgeResult(judgeResult, autoPlayEnabled);
+        judgeResult = ForceAutoPlayJudgeResult(judgeResult, autoPlaySkillLevel, allowCrit);
 
         result.JudgeResult = judgeResult;
 
@@ -233,16 +233,15 @@ public class HitJudge
         return result;
     }
 
-    private JudgeResult ForceAutoPlayJudgeResult(JudgeResult result, bool autoPlayEnabled)
+    private JudgeResult ForceAutoPlayJudgeResult(JudgeResult original, AutoPlaySkillLevel autoPlaySkillLevel, bool allowCrit)
     {
-        if (!autoPlayEnabled)
+        if (autoPlaySkillLevel == AutoPlaySkillLevel.None)
         {
-            return result;
+            return original;
         }
-        if (result != JudgeResult.Crit && result != JudgeResult.Perfect)
-        {
-            result = JudgeResult.Perfect;
-        }
+
+        var result = AutoPlayHitProvider.GetAutoPlayJudgeResult(autoPlaySkillLevel, allowCrit);
+
         return result;
     }
 

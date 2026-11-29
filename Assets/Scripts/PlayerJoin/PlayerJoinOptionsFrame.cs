@@ -98,9 +98,15 @@ public class PlayerJoinOptionsFrame : MonoBehaviour
         switch (args.SelectedItem)
         {
             case "Ready":
+                
                 if (!CheckForAutoPlay())
                 {
                     return;
+                }
+
+                if (Parent.Player.AutoPlayEnabled)
+                {
+                    Parent.Player.AutoPlaySkillLevel = AutoPlaySkillLevel.BPlus; // TODO: For Testing. Remove later.
                 }
                 Parent.State = PlayerState.PlayerJoin_Ready;
                 break;

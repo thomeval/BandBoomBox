@@ -80,7 +80,6 @@ public class PlayerJoinManager : ScreenManager
         SceneTransition(GameScene.MainMenu);
     }
 
-    // Start is called before the first frame update
     void Start()
     {
         CoreManager.PlayerManager.AllowPlayerJoining = true;
@@ -138,7 +137,6 @@ public class PlayerJoinManager : ScreenManager
             if (CoreManager.IsNetGame)
             {
                 // Send the favourite songs for the local player(s) to the server
-                // TODO: Currently fire and forget. Consider waiting for a response before transitioning.
                 var myFavourites = CoreManager.PlayerManager.GetNetworkMachineFavouriteSongSet();
                 CoreManager.ServerNetApi.RegisterMyFavouriteSongsServerRpc(myFavourites);
             }

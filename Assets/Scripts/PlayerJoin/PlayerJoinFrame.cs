@@ -179,6 +179,7 @@ public class PlayerJoinFrame : MonoBehaviour
 
         var useControllerNoteLabels = _playerJoinManager.CoreManager.Settings.AutoSetNoteLabelsFromController;
         this.Player.AutoSetLabelSkin(useControllerNoteLabels);
+
         State = PlayerState.PlayerJoin_Options;
         //PlayConfirmedSfx();
         Refresh();

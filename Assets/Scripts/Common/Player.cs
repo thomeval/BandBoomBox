@@ -279,6 +279,14 @@ public class Player : MonoBehaviour
 
     public bool IsParticipating;
 
+    public AutoPlaySkillLevel EffectiveAutoPlaySkillLevel
+    {
+        get
+        {
+            return AutoPlayEnabled ? AutoPlaySkillLevel : AutoPlaySkillLevel.None;
+        }
+    }
+
     #region Profile Data Properties
 
     public string ProfileId
@@ -394,6 +402,12 @@ public class Player : MonoBehaviour
     {
         get { return ProfileData.AutoPlayEnabled; }
         set { ProfileData.AutoPlayEnabled = value; }
+    }
+
+    public AutoPlaySkillLevel AutoPlaySkillLevel
+    {
+        get { return ProfileData.AutoPlaySkillLevel; }
+        set { ProfileData.AutoPlaySkillLevel = value; }
     }
 
     #endregion
