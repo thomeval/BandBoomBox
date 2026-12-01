@@ -96,7 +96,7 @@ public class PlayerJoinManager : ScreenManager
             var player = _playerManager.GetLocalPlayer(x);
             var frame = PlayerJoinFrames[x - 1];
 
-            frame.ToggleMenuOptions(CoreManager.Settings.EnableMomentumOption, true, CoreManager.Settings.EnableSectionDifficulty, true);
+            frame.ToggleMenuOptions(CoreManager.Settings.EnableMomentumOption, true, CoreManager.Settings.EnableSectionDifficulty, true, CoreManager.Settings.AllowMAutoPlaySkill);
 
             // Always allow AutoPlay in local play, but only allow it in netplay if the host has enabled it.
             frame.AllowAutoPlay = !CoreManager.IsNetGame || _netGameSettings.AllowAutoPlay;

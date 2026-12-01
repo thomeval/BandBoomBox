@@ -219,18 +219,27 @@ public class HitJudge
             result.DeviationResult = DeviationResult.NotHit;
         }
 
-        judgeResult = ForceAutoPlayJudgeResult(judgeResult, autoPlaySkillLevel, allowCrit);
-
-        result.JudgeResult = judgeResult;
-
+        result.JudgeResult = ForceAutoPlayJudgeResult(judgeResult, autoPlaySkillLevel, allowCrit);;
+        result.DeviationResult = ForceAutoPlayDeviationResult(result.DeviationResult, autoPlaySkillLevel);
         result.Lane = lane;
-        result.PerfPoints = JudgePerfPointValues[judgeResult];
-        result.ScorePoints = (int)(JudgeScoreValues[judgeResult] * value);
-        result.MxPoints = JudgeMxValues[judgeResult];
+        result.PerfPoints = JudgePerfPointValues[result.JudgeResult];
+        result.ScorePoints = (int)(JudgeScoreValues[result.JudgeResult] * value);
+        result.MxPoints = JudgeMxValues[result.JudgeResult];
         result.Deviation = deviation;
         result.PlayerSlot = player;
 
         return result;
+    }
+
+    private DeviationResult ForceAutoPlayDeviationResult(DeviationResult original, AutoPlaySkillLevel autoPlaySkillLevel)
+    {
+        if (original == DeviationResult.NotHit || autoPlaySkillLevel == AutoPlaySkillLevel.None)
+        {
+            return original;
+        }
+
+        var randomValue = Random.Range(0, 1000);
+        return randomValue % 2 == 0 ? DeviationResult.Early : DeviationResult.Late;
     }
 
     private JudgeResult ForceAutoPlayJudgeResult(JudgeResult original, AutoPlaySkillLevel autoPlaySkillLevel, bool allowCrit)

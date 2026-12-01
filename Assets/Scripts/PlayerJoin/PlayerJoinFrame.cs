@@ -212,8 +212,10 @@ public class PlayerJoinFrame : MonoBehaviour
         SoundEventProvider.PlaySfx(SoundEvent.SelectionConfirmed, Player.LocalSlot);
     }
 
-    public void ToggleMenuOptions(bool showMomentum, bool showAllyBoost, bool showSectionDifficulty, bool showLaneOrder)
+    public void ToggleMenuOptions(bool showMomentum, bool showAllyBoost, bool showSectionDifficulty, bool showLaneOrder, bool showMAutoPlaySkill)
     {
-        OptionsFrame.ToggleMenuOptions(showMomentum, showAllyBoost, showSectionDifficulty, showLaneOrder);
+        OptionsFrame.ToggleMenuOptions(showMomentum, showAllyBoost, showSectionDifficulty, showLaneOrder, showMAutoPlaySkill);
     }
+
+
 }

@@ -10,5 +10,6 @@
     S,
     SPlus,
     SS,
+    M,
     Perfect
 }

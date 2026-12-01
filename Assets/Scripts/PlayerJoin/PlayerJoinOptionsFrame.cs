@@ -20,6 +20,7 @@ public class PlayerJoinOptionsFrame : MonoBehaviour
     public Text TxtLaneOrderType;
     public Text TxtAutoTurboEnabled;
     public Text TxtAutoPlayEnabled;
+    public Text TxtAutoPlaySkillLevel;
 
     public GameObject MomentumMenuItem;
     public GameObject AllyBoostMenuItem;
@@ -28,8 +29,25 @@ public class PlayerJoinOptionsFrame : MonoBehaviour
 
     public Grade?[] Goals = { null, Grade.D, Grade.DPlus, Grade.C, Grade.CPlus, Grade.B, Grade.BPlus, Grade.A, Grade.APlus, Grade.S, Grade.SPlus };
     public int[] MomentumAmounts = { 0, 10, 25, 50, 100 };
-    NoteType[] _noteTypesInPreview = { NoteType.A, NoteType.B, NoteType.X, NoteType.Y, NoteType.Down, NoteType.Right, NoteType.Left, NoteType.Up };
+
     public List<Note> NotePreviews;
+
+   private NoteType[] _noteTypesInPreview = { NoteType.A, NoteType.B, NoteType.X, NoteType.Y, NoteType.Down, NoteType.Right, NoteType.Left, NoteType.Up };
+
+   private List<AutoPlaySkillLevel> _selectableAutoPlaySkillLevels = new () 
+   { 
+       AutoPlaySkillLevel.C, 
+       AutoPlaySkillLevel.CPlus, 
+       AutoPlaySkillLevel.B, 
+       AutoPlaySkillLevel.BPlus, 
+       AutoPlaySkillLevel.A, 
+       AutoPlaySkillLevel.APlus, 
+       AutoPlaySkillLevel.S,
+       AutoPlaySkillLevel.SPlus,
+       AutoPlaySkillLevel.SS,
+       AutoPlaySkillLevel.M,
+       AutoPlaySkillLevel.Perfect
+   };
 
     void OnEnable()
     {
@@ -90,6 +108,12 @@ public class PlayerJoinOptionsFrame : MonoBehaviour
             case "Autoplay":
                 Parent.Player.AutoPlayEnabled = !Parent.Player.AutoPlayEnabled;
                 break;
+            case "Autoplay Skill":
+                var idx = _selectableAutoPlaySkillLevels.IndexOf(Parent.Player.AutoPlaySkillLevel);
+                idx += amount;
+                idx = Math.Clamp(idx,0, _selectableAutoPlaySkillLevels.Count-1);
+                Parent.Player.AutoPlaySkillLevel = _selectableAutoPlaySkillLevels[idx];
+                break;
         }
     }
 
@@ -104,10 +128,6 @@ public class PlayerJoinOptionsFrame : MonoBehaviour
                     return;
                 }
 
-                if (Parent.Player.AutoPlayEnabled)
-                {
-                    Parent.Player.AutoPlaySkillLevel = AutoPlaySkillLevel.BPlus; // TODO: For Testing. Remove later.
-                }
                 Parent.State = PlayerState.PlayerJoin_Ready;
                 break;
             case "Select Profile":
@@ -166,6 +186,7 @@ public class PlayerJoinOptionsFrame : MonoBehaviour
         TxtLaneOrderType.text = player.LaneOrderType.ToString();
         TxtAutoTurboEnabled.text = BoolToOnOff(player.AutoTurboEnabled);
         TxtAutoPlayEnabled.text = BoolToOnOff(player.AutoPlayEnabled);
+        TxtAutoPlaySkillLevel.text = player.AutoPlaySkillLevel.ToString().Replace("Plus", "+");
     }
 
     private string BoolToOnOff(bool value)
@@ -206,11 +227,16 @@ public class PlayerJoinOptionsFrame : MonoBehaviour
         }
     }
 
-    public void ToggleMenuOptions(bool showMomentum, bool showAllyBoost, bool showSectionDifficulty, bool showLaneOrder)
+    public void ToggleMenuOptions(bool showMomentum, bool showAllyBoost, bool showSectionDifficulty, bool showLaneOrder, bool showMAutoPlaySkill)
     {
         MomentumMenuItem.SetActive(showMomentum);
         AllyBoostMenuItem.SetActive(showAllyBoost);
         SectionDifficultyMenuItem.SetActive(showSectionDifficulty);
         LaneOrderTypeMenuItem.SetActive(showLaneOrder);
+
+        if (!showMAutoPlaySkill)
+        {
+            _selectableAutoPlaySkillLevels.Remove(AutoPlaySkillLevel.M);
+        }
     }
 }
