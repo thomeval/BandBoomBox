@@ -319,6 +319,13 @@ public class InputManager : MonoBehaviour
         }
     }
 
+    public void ResetModifiers()
+    {
+        ModifierShift = false;
+        ModifierAlt = false;
+        ModifierCtrl = false;
+    }
+
     public string GetPreferredNoteLabels()
     {
         _playerInput ??= GetComponent<PlayerInput>();

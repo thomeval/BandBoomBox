@@ -123,6 +123,7 @@ public class ChartEditorPlaybackManager : MonoBehaviour
         _parent.SongManager.PlayFromPosition(songPosition);
         _parent.ChartEditorState = ChartEditorState.Playback;
         _parent.NoteClapper.ResetIndex();
+        _parent.InputManager.ResetModifiers();
         _parent.SetActionMap(ActionMapType.Gameplay);
         _parent.DisplayMessage("Press Esc to stop playback, or Space to pause.");
     }

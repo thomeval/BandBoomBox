@@ -59,6 +59,8 @@ public class ChartEditorManager : ScreenManager
         }
     }
 
+    public InputManager InputManager;
+
     public const Difficulty DEFAULT_PALETTE = Difficulty.Expert;
 
     private readonly float[] _stepSizes = new[] { 0.25f, 0.5f, 1, 2, 3, 4, 6, 8 };
@@ -177,6 +179,7 @@ public class ChartEditorManager : ScreenManager
     void Awake()
     {
         Helpers.AutoAssign(ref NoteGenerator);
+        Helpers.AutoAssign(ref InputManager);
         SongManager = FindObjectOfType<SongManager>();
     }
     // Start is called before the first frame update
@@ -332,6 +335,7 @@ public class ChartEditorManager : ScreenManager
         if (Clipboard.ShouldHandleInput(inputEvent))
         {
             Clipboard.OnPlayerInput(inputEvent);
+            return;
         }
 
         switch (inputEvent.Action)

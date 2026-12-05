@@ -43,7 +43,6 @@ public class CoreManager : MonoBehaviour
     public SettingsHelper SettingsHelper;
 
     public ControlsManager ControlsManager;
-    public InputManager InputManager;
 
     public bool TitleScreenShown;
     public bool IsNetGame;
