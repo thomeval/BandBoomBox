@@ -80,7 +80,6 @@ public class PlayerJoinManager : ScreenManager
         SceneTransition(GameScene.MainMenu);
     }
 
-    // Start is called before the first frame update
     void Start()
     {
         CoreManager.PlayerManager.AllowPlayerJoining = true;
@@ -97,7 +96,7 @@ public class PlayerJoinManager : ScreenManager
             var player = _playerManager.GetLocalPlayer(x);
             var frame = PlayerJoinFrames[x - 1];
 
-            frame.ToggleMenuOptions(CoreManager.Settings.EnableMomentumOption, true, CoreManager.Settings.EnableSectionDifficulty, true);
+            frame.ToggleMenuOptions(CoreManager.Settings.EnableMomentumOption, true, CoreManager.Settings.EnableSectionDifficulty, true, CoreManager.Settings.AllowMAutoPlaySkill);
 
             // Always allow AutoPlay in local play, but only allow it in netplay if the host has enabled it.
             frame.AllowAutoPlay = !CoreManager.IsNetGame || _netGameSettings.AllowAutoPlay;
@@ -138,7 +137,6 @@ public class PlayerJoinManager : ScreenManager
             if (CoreManager.IsNetGame)
             {
                 // Send the favourite songs for the local player(s) to the server
-                // TODO: Currently fire and forget. Consider waiting for a response before transitioning.
                 var myFavourites = CoreManager.PlayerManager.GetNetworkMachineFavouriteSongSet();
                 CoreManager.ServerNetApi.RegisterMyFavouriteSongsServerRpc(myFavourites);
             }

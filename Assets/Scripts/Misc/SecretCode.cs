@@ -6,4 +6,5 @@ public enum SecretCode
     EnableSectionDifficulty = 3,
     AbsolutelyNothing = 4,
     AllowEvenMorePlayerSlots = 6,
+    AllowMAutoPlaySkill = 7
 }

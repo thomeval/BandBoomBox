@@ -198,10 +198,10 @@ public class HitJudge
 
     public HitResult GetHitResult(float deviation, int player, Difficulty difficulty, int lane, NoteType noteType, NoteClass noteClass)
     {
-        return GetHitResult(deviation, player, difficulty, lane, noteType, noteClass, false, false);
+        return GetHitResult(deviation, player, difficulty, lane, noteType, noteClass, false, AutoPlaySkillLevel.None);
     }
 
-    public HitResult GetHitResult(float deviation, int player, Difficulty difficulty, int lane, NoteType noteType, NoteClass noteClass, bool allowCrit, bool autoPlayEnabled)
+    public HitResult GetHitResult(float deviation, int player, Difficulty difficulty, int lane, NoteType noteType, NoteClass noteClass, bool allowCrit, AutoPlaySkillLevel autoPlaySkillLevel)
     {
         var result = new HitResult();
         var value = NoteUtils.GetNoteValue(noteType, noteClass);
@@ -219,30 +219,38 @@ public class HitJudge
             result.DeviationResult = DeviationResult.NotHit;
         }
 
-        judgeResult = ForceAutoPlayJudgeResult(judgeResult, autoPlayEnabled);
-
-        result.JudgeResult = judgeResult;
-
+        result.JudgeResult = ForceAutoPlayJudgeResult(judgeResult, autoPlaySkillLevel, allowCrit);;
+        result.DeviationResult = ForceAutoPlayDeviationResult(result.DeviationResult, autoPlaySkillLevel);
         result.Lane = lane;
-        result.PerfPoints = JudgePerfPointValues[judgeResult];
-        result.ScorePoints = (int)(JudgeScoreValues[judgeResult] * value);
-        result.MxPoints = JudgeMxValues[judgeResult];
+        result.PerfPoints = JudgePerfPointValues[result.JudgeResult];
+        result.ScorePoints = (int)(JudgeScoreValues[result.JudgeResult] * value);
+        result.MxPoints = JudgeMxValues[result.JudgeResult];
         result.Deviation = deviation;
         result.PlayerSlot = player;
 
         return result;
     }
 
-    private JudgeResult ForceAutoPlayJudgeResult(JudgeResult result, bool autoPlayEnabled)
+    private DeviationResult ForceAutoPlayDeviationResult(DeviationResult original, AutoPlaySkillLevel autoPlaySkillLevel)
     {
-        if (!autoPlayEnabled)
+        if (original == DeviationResult.NotHit || autoPlaySkillLevel == AutoPlaySkillLevel.None)
         {
-            return result;
+            return original;
         }
-        if (result != JudgeResult.Crit && result != JudgeResult.Perfect)
+
+        var randomValue = Random.Range(0, 1000);
+        return randomValue % 2 == 0 ? DeviationResult.Early : DeviationResult.Late;
+    }
+
+    private JudgeResult ForceAutoPlayJudgeResult(JudgeResult original, AutoPlaySkillLevel autoPlaySkillLevel, bool allowCrit)
+    {
+        if (autoPlaySkillLevel == AutoPlaySkillLevel.None)
         {
-            result = JudgeResult.Perfect;
+            return original;
         }
+
+        var result = AutoPlayHitProvider.GetAutoPlayJudgeResult(autoPlaySkillLevel, allowCrit);
+
         return result;
     }
 
