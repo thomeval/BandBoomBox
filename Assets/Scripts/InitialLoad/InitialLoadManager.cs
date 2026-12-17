@@ -14,13 +14,16 @@ public class InitialLoadManager : ScreenManager
     void Start()
     {
         TxtLoading.text = "Loading. Please wait...";
-        Debug.Log($"App Save Folder: {Helpers.AppSaveFolder}");
+        Debug.Log($"App Save Folder: {Helpers.AppSaveFolder }");
+        Debug.Log($"Profiles Folder: {Helpers.ProfilesFolder }");
+        DataMigration.MigrateSaveData();
         CoreManager.LoadSettings();
+        DataMigration.MigrateSettings(CoreManager.Settings);
         CoreManager.SongLibrary.LoadSongsCompleted += SongLibrary_LoadSongsCompleted;
         CoreManager.SongLibrary.LoadSongs();
         CoreManager.HighScoreManager.Load();
         CoreManager.SongLibrary.SetIsNewFlags(CoreManager.HighScoreManager);
-        CoreManager.ProfileManager.ProfilesPath = CoreManager.Settings.ProfilesPath;
+        CoreManager.ProfileManager.ProfilesPath = Helpers.ProfilesFolder;
         CoreManager.ProfileManager.Load();
         CoreManager.ProfileManager.InitPlayerHighScoreCache(CoreManager.SongLibrary.Songs);
         CoreManager.Settings.ShowEndingInOptions = CoreManager.ProfileManager.AnyPlayerSeenEnding();

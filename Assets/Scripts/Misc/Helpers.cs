@@ -13,7 +13,9 @@ public static class Helpers
     {
         {"%AppInstallFolder%", AppInstallFolder},
         {"%AppSaveFolder%", AppSaveFolder},
+        {"%DocumentsFolder%", DocumentsFolder},
         {"%StreamingAssetsFolder%", Application.streamingAssetsPath}
+
     };
 
     /// <summary>
@@ -281,7 +283,8 @@ public static class Helpers
             return Path.GetDirectoryName(appFileName);
         }
     }
-    public static string AppSaveFolder
+
+    public static string DocumentsFolder
     {
         get
         {
@@ -292,6 +295,22 @@ public static class Helpers
             }
 
             return Path.Combine(myDocs, "My Games", "Band BoomBox");
+        }
+    }
+
+    public static string AppSaveFolder
+    {
+        get
+        {
+            return Path.Combine(DocumentsFolder, "SaveData");
+        }
+    }
+
+    public static string ProfilesFolder
+    {
+        get
+        {
+            return Path.Combine(AppSaveFolder, "Profiles");
         }
     }
 

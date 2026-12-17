@@ -92,6 +92,7 @@
     <Compile Include="Assets\Scripts\SongEditor\Pages\EditorDetailsPage.cs" />
     <Compile Include="Assets\Scripts\NetPlay\ServerNetApi.cs" />
     <Compile Include="Assets\Scripts\ChartEditor\EditorNotePaletteItem.cs" />
+    <Compile Include="Assets\Scripts\Misc\DataMigration.cs" />
     <Compile Include="Assets\Scripts\Songs\SongChartNoteCounts.cs" />
     <Compile Include="Assets\Scripts\PlayerJoin\PlayerJoinManager.cs" />
     <Compile Include="Assets\Scripts\SongEditor\Pages\EditorChartListPage.cs" />
