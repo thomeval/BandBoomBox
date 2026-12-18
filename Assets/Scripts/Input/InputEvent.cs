@@ -20,7 +20,7 @@ public class InputEvent
         { InputAction.Right, InputAction.Right },
         { InputAction.Up, InputAction.Up },
         { InputAction.Down, InputAction.Down },
-        { InputAction.Editor_PlayPause, InputAction.A},
+        { InputAction.Editor_PlayPause, InputAction.Turbo},
         { InputAction.Editor_Confirm, InputAction.A},
         { InputAction.Editor_NoteA, InputAction.A },
         { InputAction.Editor_NoteB, InputAction.B },
