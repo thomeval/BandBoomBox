@@ -30,7 +30,6 @@ public class Menu : MonoBehaviour
 
     [SerializeField]
     private int _selectedIndex;
-    private bool _firstDraw;
 
     public int SelectedIndex
     {
@@ -92,6 +91,7 @@ public class Menu : MonoBehaviour
     }
 
     public string CancelMenuAction;
+    public string TurboButtonAction;
 
     public int PlayerSlot;
 
@@ -140,7 +140,7 @@ public class Menu : MonoBehaviour
         SelectionHighlight.Awake();
         SetHighlightColor();
     }
-    // Start is called before the first frame update
+
     void Start()
     {
         FullRefresh();
@@ -308,8 +308,11 @@ public class Menu : MonoBehaviour
             case InputAction.Right:
                 RaiseItemShifted(1);
                 break;
-            case InputAction.Pause:
+            case InputAction.Turbo:
+                HandleTurboButton();
+                break;
             case InputAction.A:
+            case InputAction.Pause:
                 RaiseItemSelected(false);
                 break;
             case InputAction.B:
@@ -318,7 +321,25 @@ public class Menu : MonoBehaviour
                 break;
 
         }
+    }
 
+    private void HandleTurboButton()
+    {
+        if (string.IsNullOrEmpty(TurboButtonAction))
+        {
+            RaiseItemSelected(false);
+            return;
+        }
+        var hasStartAction = _menuItems.Any(e => e.Text == TurboButtonAction);
+
+        if (!hasStartAction)
+        {
+            RaiseItemSelected(false);
+            return;
+        }
+
+        SoundEventProvider.PlaySfx(SoundEvent.SelectionConfirmed, PlayerSlot);
+        this.SendMessageUpwards("MenuItemSelected", GetEventArgs(TurboButtonAction));
     }
 
     private void RaiseItemShifted(int delta)

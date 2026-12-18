@@ -9661,6 +9661,14 @@ PrefabInstance:
       propertyPath: TxtExplanation
       value: 
       objectReference: {fileID: 7745448645956445064}
+    - target: {fileID: 1923562749500750279, guid: 512378adc8e68f540b09378e9117109b, type: 3}
+      propertyPath: TurboButtonAction
+      value: Ready
+      objectReference: {fileID: 0}
+    - target: {fileID: 1923562749500750279, guid: 512378adc8e68f540b09378e9117109b, type: 3}
+      propertyPath: StartButtonMenuAction
+      value: Ready
+      objectReference: {fileID: 0}
     - target: {fileID: 2362600706635371878, guid: 512378adc8e68f540b09378e9117109b, type: 3}
       propertyPath: m_audioClip
       value: 
