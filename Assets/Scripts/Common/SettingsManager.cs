@@ -7,8 +7,8 @@ public class SettingsManager : MonoBehaviour
 {
     public string[] SongFolders =
     {
-        Path.Combine("%StreamingAssetsFolder%","Songs"),
-        Path.Combine("%AppSaveFolder%","Songs")
+        Path.Combine("%DocumentsFolder%","Songs"),
+        Path.Combine("%StreamingAssetsFolder%","Songs")
     };
 
     public string LastPlayedSong;
