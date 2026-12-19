@@ -237,6 +237,15 @@ public class InputManager : MonoBehaviour
     {
         ChooseAndRegisterInput(value, null, null, InputAction.Editor_Paste, null, InputAction.Editor_PasteInverted);
     }
+    void OnEditor_SelectAll(InputValue value)
+    {
+        ChooseAndRegisterInput(value, null, null, InputAction.Editor_SelectAll, null, InputAction.Editor_SelectNone);
+    }
+
+    void OnEditor_Undo(InputValue value)
+    {
+        ChooseAndRegisterInput(value, null, null, InputAction.Editor_Undo, null, null);
+    }
 
     void OnEditor_ModifierShift(InputValue value)
     {

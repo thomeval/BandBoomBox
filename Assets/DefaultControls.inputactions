@@ -9,7 +9,7 @@
                     "name": "Left",
                     "type": "Button",
                     "id": "98644854-7fd7-434d-b438-d004f495244e",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "Press(behavior=2)",
                     "initialStateCheck": false
@@ -537,7 +537,7 @@
                     "name": "Editor_NoteA",
                     "type": "Button",
                     "id": "c5ec04f8-2b19-4528-8af2-15921e9eeb05",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
@@ -789,7 +789,25 @@
                     "name": "Editor_Paste",
                     "type": "Button",
                     "id": "bc7c8d08-89ed-418a-910f-3eec95e44db9",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Editor_SelectAll",
+                    "type": "Button",
+                    "id": "79aea246-c2c5-4c7f-a8e7-dc3c491a4598",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Editor_Undo",
+                    "type": "Button",
+                    "id": "6b1aabab-8930-4900-bbd4-4f6b3bdfe417",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
@@ -1431,6 +1449,72 @@
                     "processors": "",
                     "groups": "",
                     "action": "Editor_Paste",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "One Modifier",
+                    "id": "48fee1fd-79ae-4731-b23a-31e71e157492",
+                    "path": "OneModifier",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Editor_SelectAll",
+                    "isComposite": true,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "modifier",
+                    "id": "6688323a-5bb4-4496-85aa-46abb4a0b724",
+                    "path": "<Keyboard>/ctrl",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Editor_SelectAll",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "binding",
+                    "id": "2d70a129-31b5-4d59-8215-9c8769641c9f",
+                    "path": "<Keyboard>/a",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Editor_SelectAll",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "One Modifier",
+                    "id": "51bd6156-9fe6-43f8-bd4c-613a1e73809a",
+                    "path": "OneModifier",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Editor_Undo",
+                    "isComposite": true,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "modifier",
+                    "id": "c0b56f53-314f-48c5-bcc8-e1b9b907b6d9",
+                    "path": "<Keyboard>/ctrl",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Editor_Undo",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "binding",
+                    "id": "e9250c0a-0135-4851-8002-5367eb78be05",
+                    "path": "<Keyboard>/z",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Editor_Undo",
                     "isComposite": false,
                     "isPartOfComposite": true
                 }

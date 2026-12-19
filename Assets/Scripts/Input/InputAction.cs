@@ -59,6 +59,10 @@ public enum InputAction
     Editor_Paste,
     Editor_PasteInverted,
     Editor_ClearRegion,
-    Editor_SwapNoteHands
+    Editor_SwapNoteHands,
+    Editor_SelectAll,
+    Editor_SelectNone,
+    Editor_Undo
+
 }
 

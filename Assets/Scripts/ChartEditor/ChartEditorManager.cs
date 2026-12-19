@@ -394,8 +394,38 @@ public class ChartEditorManager : ScreenManager
             case InputAction.Editor_SwapNoteHands:
                 NoteTransformer.SwapHandsAtCurrentPosition();
                 break;
+                case InputAction.Editor_Undo:
+                PlaySfx(SoundEvent.Mistake);
+                DisplayMessage("Undo not implemented yet.", true);
+                break;
+                case InputAction.Editor_SelectAll:
+                SelectWholeSong();
+                break;
+                case InputAction.Editor_SelectNone:
+                ClearSelectedRegion();
+                break;
         }
 
+    }
+
+    private void ClearSelectedRegion()
+    {
+        SelectedRegionStart = null;
+        SelectedRegionEnd = null;
+        DisplayMessage("Cleared current selection.", false);
+        PlaySfx(SoundEvent.SelectionCancelled);
+        UpdateHud();
+        NoteManager.HighlightRegion((float?)SelectedRegionStart, (float?)SelectedRegionEnd, CurrentSongData.Bpm);
+    }
+
+    private void SelectWholeSong()
+    {
+        SelectedRegionStart = 0.0;
+        SelectedRegionEnd = CurrentSongData.LengthInBeats;
+        DisplayMessage("Selected entire song.", false);
+        PlaySfx(SoundEvent.Editor_SelectRegionEnd);
+        UpdateHud();
+        NoteManager.HighlightRegion((float?)SelectedRegionStart, (float?)SelectedRegionEnd, CurrentSongData.Bpm);
     }
 
     private void SetSelectedRegion()
