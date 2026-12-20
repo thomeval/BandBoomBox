@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
 using UnityEngine;
+using UnityEngine.U2D.Animation;
 using UnityEngine.UI;
 
 public class ChartEditorManager : ScreenManager
@@ -10,7 +11,7 @@ public class ChartEditorManager : ScreenManager
 
     [Header("Text Controls")]
     public Text TxtCursorPosition;
-    public Text TxtChartDifficulty;
+    public SpriteResolver ImgChartDifficultyIcon;
     public Text TxtStepSize;
     public Text TxtScrollSpeed;
     public Text TxtSelectedRegion;
@@ -203,7 +204,7 @@ public class ChartEditorManager : ScreenManager
 
         CurrentSongData = Helpers.TryGetArg<SongData>(args, "SelectedSongData") ?? CoreManager.SongLibrary.Songs[0];
         CurrentChart = Helpers.TryGetArg<SongChart>(args, "SelectedSongChart") ?? CurrentSongData.GetChart("Main", Difficulty.Hard);
-        TxtChartDifficulty.text = CurrentChart.Difficulty.GetDisplayName();
+        ImgChartDifficultyIcon.SetCategoryAndLabel("NoteHighwayDifficultyIcons", "" + CurrentChart.Difficulty);
 
         NoteGenerator.GenerateBeatLines(CurrentSongData, this.NoteManager);
         var temp = NoteGenerator.LoadSongNotes(CurrentChart);

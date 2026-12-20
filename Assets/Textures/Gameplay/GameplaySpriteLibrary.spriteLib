@@ -133,6 +133,16 @@ MonoBehaviour:
       m_Sprite: {fileID: 1680734709, guid: 198d1ff8731ab9b40aad12033001e681, type: 3}
       m_FromMain: 1
       m_SpriteOverride: {fileID: 1680734709, guid: 198d1ff8731ab9b40aad12033001e681, type: 3}
+    - m_Name: P7
+      m_Hash: 65006244
+      m_Sprite: {fileID: 18969708, guid: 198d1ff8731ab9b40aad12033001e681, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 18969708, guid: 198d1ff8731ab9b40aad12033001e681, type: 3}
+    - m_Name: P8
+      m_Hash: 325121845
+      m_Sprite: {fileID: -1643804812, guid: 198d1ff8731ab9b40aad12033001e681, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -1643804812, guid: 198d1ff8731ab9b40aad12033001e681, type: 3}
     m_FromMain: 1
     m_EntryOverrideCount: 0
   - m_Name: ScoreCategories
@@ -233,81 +243,81 @@ MonoBehaviour:
     m_OverrideEntries:
     - m_Name: A
       m_Hash: 333029003
-      m_Sprite: {fileID: 0}
+      m_Sprite: {fileID: -1593631918, guid: 3561d42a901b11b4f9d4d8a6ba14b9e3, type: 3}
       m_FromMain: 1
       m_SpriteOverride: {fileID: 0}
     - m_Name: B
       m_Hash: 181456689
-      m_Sprite: {fileID: 0}
+      m_Sprite: {fileID: -803327797, guid: 3561d42a901b11b4f9d4d8a6ba14b9e3, type: 3}
       m_FromMain: 1
       m_SpriteOverride: {fileID: 0}
     - m_Name: X
       m_Hash: 934426187
-      m_Sprite: {fileID: 0}
+      m_Sprite: {fileID: -1433185521, guid: 3561d42a901b11b4f9d4d8a6ba14b9e3, type: 3}
       m_FromMain: 1
       m_SpriteOverride: {fileID: 0}
     - m_Name: Y
       m_Hash: 11863773
-      m_Sprite: {fileID: 0}
+      m_Sprite: {fileID: 689223892, guid: 3561d42a901b11b4f9d4d8a6ba14b9e3, type: 3}
       m_FromMain: 1
       m_SpriteOverride: {fileID: 0}
     - m_Name: Left
       m_Hash: 441796694
-      m_Sprite: {fileID: 0}
+      m_Sprite: {fileID: 114290662, guid: 3561d42a901b11b4f9d4d8a6ba14b9e3, type: 3}
       m_FromMain: 1
       m_SpriteOverride: {fileID: 0}
     - m_Name: Down
       m_Hash: 1020083973
-      m_Sprite: {fileID: 0}
+      m_Sprite: {fileID: 1080608843, guid: 3561d42a901b11b4f9d4d8a6ba14b9e3, type: 3}
       m_FromMain: 1
       m_SpriteOverride: {fileID: 0}
     - m_Name: Up
       m_Hash: 370199250
-      m_Sprite: {fileID: 0}
+      m_Sprite: {fileID: -812939323, guid: 3561d42a901b11b4f9d4d8a6ba14b9e3, type: 3}
       m_FromMain: 1
       m_SpriteOverride: {fileID: 0}
     - m_Name: Right
       m_Hash: 889936400
-      m_Sprite: {fileID: 0}
+      m_Sprite: {fileID: 1513787475, guid: 3561d42a901b11b4f9d4d8a6ba14b9e3, type: 3}
       m_FromMain: 1
       m_SpriteOverride: {fileID: 0}
     - m_Name: LB
       m_Hash: 96940618
-      m_Sprite: {fileID: 0}
+      m_Sprite: {fileID: 572824959, guid: 3561d42a901b11b4f9d4d8a6ba14b9e3, type: 3}
       m_FromMain: 1
       m_SpriteOverride: {fileID: 0}
     - m_Name: LT
       m_Hash: 823363355
-      m_Sprite: {fileID: 0}
+      m_Sprite: {fileID: -847382566, guid: 3561d42a901b11b4f9d4d8a6ba14b9e3, type: 3}
       m_FromMain: 1
       m_SpriteOverride: {fileID: 0}
     - m_Name: RB
       m_Hash: 293997973
-      m_Sprite: {fileID: 0}
+      m_Sprite: {fileID: 1828804661, guid: 3561d42a901b11b4f9d4d8a6ba14b9e3, type: 3}
       m_FromMain: 1
       m_SpriteOverride: {fileID: 0}
     - m_Name: RT
       m_Hash: 626178244
-      m_Sprite: {fileID: 0}
+      m_Sprite: {fileID: 7430548, guid: 3561d42a901b11b4f9d4d8a6ba14b9e3, type: 3}
       m_FromMain: 1
       m_SpriteOverride: {fileID: 0}
     - m_Name: Start
       m_Hash: 515406475
-      m_Sprite: {fileID: 0}
+      m_Sprite: {fileID: -593418193, guid: 3561d42a901b11b4f9d4d8a6ba14b9e3, type: 3}
       m_FromMain: 1
       m_SpriteOverride: {fileID: 0}
     - m_Name: Select
       m_Hash: 207548406
-      m_Sprite: {fileID: 0}
+      m_Sprite: {fileID: 1138843364, guid: 3561d42a901b11b4f9d4d8a6ba14b9e3, type: 3}
       m_FromMain: 1
       m_SpriteOverride: {fileID: 0}
     - m_Name: KBEnter
       m_Hash: 660819437
-      m_Sprite: {fileID: 0}
+      m_Sprite: {fileID: 504113382, guid: 3561d42a901b11b4f9d4d8a6ba14b9e3, type: 3}
       m_FromMain: 1
       m_SpriteOverride: {fileID: 0}
     m_FromMain: 1
-    m_EntryOverrideCount: 0
+    m_EntryOverrideCount: 15
   - m_Name: AllyBoostIcons
     m_Hash: 563570659
     m_CategoryList: []
@@ -332,6 +342,37 @@ MonoBehaviour:
       m_Sprite: {fileID: 21300000, guid: 7d09821ce06a97b47b8c3f0431957d5d, type: 3}
       m_FromMain: 1
       m_SpriteOverride: {fileID: 21300000, guid: 7d09821ce06a97b47b8c3f0431957d5d, type: 3}
+    m_FromMain: 1
+    m_EntryOverrideCount: 0
+  - m_Name: UrlIcons
+    m_Hash: 833397903
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: None
+      m_Hash: 530755569
+      m_Sprite: {fileID: 0}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 0}
+    - m_Name: Other
+      m_Hash: 412686884
+      m_Sprite: {fileID: 0}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 0}
+    - m_Name: Discord
+      m_Hash: 24059996
+      m_Sprite: {fileID: 0}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 0}
+    - m_Name: SoundCloud
+      m_Hash: 730869893
+      m_Sprite: {fileID: 0}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 0}
+    - m_Name: Web
+      m_Hash: 763657905
+      m_Sprite: {fileID: 21300000, guid: 74722ed9291f6de4eb088322315db8b6, type: 3}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 21300000, guid: 74722ed9291f6de4eb088322315db8b6, type: 3}
     m_FromMain: 1
     m_EntryOverrideCount: 0
   - m_Name: TimingIcons
@@ -707,6 +748,47 @@ MonoBehaviour:
       m_SpriteOverride: {fileID: 1253543962, guid: f3a76e2ee9094cb4d87c9b0ac35dd4ee, type: 3}
     m_FromMain: 0
     m_EntryOverrideCount: 0
+  - m_Name: NoteHighwayDifficultyIcons
+    m_Hash: 1011353369
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Beginner
+      m_Hash: 704035469
+      m_Sprite: {fileID: 21300000, guid: f794d0aaadecc794ca3c7828b7b52370, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 21300000, guid: f794d0aaadecc794ca3c7828b7b52370, type: 3}
+    - m_Name: Medium
+      m_Hash: 31408257
+      m_Sprite: {fileID: 21300000, guid: f794d0aaadecc794ca3c7828b7b52370, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 21300000, guid: f794d0aaadecc794ca3c7828b7b52370, type: 3}
+    - m_Name: Mild
+      m_Hash: 212545209
+      m_Sprite: {fileID: 21300000, guid: f794d0aaadecc794ca3c7828b7b52370, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 21300000, guid: f794d0aaadecc794ca3c7828b7b52370, type: 3}
+    - m_Name: Hard
+      m_Hash: 556249324
+      m_Sprite: {fileID: 21300000, guid: f794d0aaadecc794ca3c7828b7b52370, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 21300000, guid: f794d0aaadecc794ca3c7828b7b52370, type: 3}
+    - m_Name: Expert
+      m_Hash: 146249332
+      m_Sprite: {fileID: 21300000, guid: f794d0aaadecc794ca3c7828b7b52370, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 21300000, guid: f794d0aaadecc794ca3c7828b7b52370, type: 3}
+    - m_Name: Nerf
+      m_Hash: 759899840
+      m_Sprite: {fileID: 21300000, guid: f794d0aaadecc794ca3c7828b7b52370, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 21300000, guid: f794d0aaadecc794ca3c7828b7b52370, type: 3}
+    - m_Name: Extra
+      m_Hash: 217981537
+      m_Sprite: {fileID: 21300000, guid: f794d0aaadecc794ca3c7828b7b52370, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 21300000, guid: f794d0aaadecc794ca3c7828b7b52370, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 7
   m_PrimaryLibraryGUID: 68cd71c78ac4f2441bd19f780ffc1905
-  m_ModificationHash: 639105700805781337
+  m_ModificationHash: 639333038090705214
   m_Version: 1

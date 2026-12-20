@@ -15,7 +15,7 @@ public class PlayerHudManager : MonoBehaviour
     public Text TxtRanking;
     public GameObject AutoPlayIndicator;
     public Text TxtPerfPercent;
-    public Text TxtDifficulty;
+    public SpriteResolver ImgDifficultyIcon;
     public TimingDisplay TimingDisplay;
     public LaneFlasher LaneFlasher;
     public NoteHitFlasher NoteHitFlasher;
@@ -41,7 +41,7 @@ public class PlayerHudManager : MonoBehaviour
 
         var playerSpriteId = Player == null ? "None" : Player.GetPlayerIdSprite();
         _playerIdentifierResolver.SetCategoryAndLabel("PlayerIdentifiers", playerSpriteId);
-        TxtDifficulty.text = Player.Difficulty.GetDisplayName();
+        ImgDifficultyIcon.SetCategoryAndLabel("NoteHighwayDifficultyIcons", "" + Player.Difficulty);
         TxtPerfPercent.text = string.Format(CultureInfo.InvariantCulture, "{0:N1}%", Player.PerfPercent * 100);
         TxtCombo.text = string.Format(CultureInfo.InvariantCulture, "{0:000}", Player.Combo);
         TxtRanking.enabled = ShowRankings;
