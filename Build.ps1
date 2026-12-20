@@ -73,6 +73,7 @@ function Build-Project()
     Write-Host "Building $TargetPlatform to $BuildPath..."
     . $unityPath -quit -batchmode -projectpath $ProjectPath -$targetSwitch $BuildPath $debugArg -logFile $LogFilePath | Out-Default
     Get-ChildItem -Path $folder *_DoNotShip -Recurse | Remove-Item -Recurse
+	Copy-Item "$PSScriptRoot/recomplauncher.json" $folder
 
     [string] $archiveName =  "$ReleasesPath\$GameName $GameVersion ($TargetPlatform).zip"
     Write-Host "Creating Archive at $archiveName"

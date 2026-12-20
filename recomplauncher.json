@@ -1,0 +1,37 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "Band BoomBox",
+  "repo": "thomeval/BandBoomBox",
+  "start": {
+    "program": [
+      "Band BoomBox.exe",
+      "Band BoomBox.x86_64"
+    ]
+  },
+  "settings": [
+  ],
+  "system": {
+    "windows": {
+      "version": "10",
+      "graphics": {
+        "d3d11": "11_0"
+      }
+    },
+    "linux": {
+      "graphics": {
+        "vulkan": "1.0",
+        "opengl": "3.2"
+      }
+    }
+    },
+    "recommended": {
+      "os": "Windows 10 or later, OR Ubuntu Linux 22.04 or later, OR SteamOS 3.4 or later",
+      "cpu": "Intel Core i5 6600K",
+      "gpu": "Nvidia GeForce GTX 960",
+      "ram": "8 GB",
+      "storage": "500 MB"
+    },
+    "notes": "16:9 Aspect Ratio display recommended, with a minimum resolution of 1280x720 (720p). The game will run on other aspect ratios, but this may result in a stretched image.\nOne XInput compatible controller per player (alternatively, one player can play using a keyboard)."
+  
+}
