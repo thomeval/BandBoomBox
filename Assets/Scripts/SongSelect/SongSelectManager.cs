@@ -65,6 +65,18 @@ public class SongSelectManager : ScreenManager
 
         PlayerHighScoreListDisplay.Init();
         InputDasRouter.Callback += OnPlayerInput;
+        switch (CoreManager.Settings.SongSelectInputDasRate)
+        {
+            case SongSelectInputDasRate.Slow:
+                InputDasRouter.DasRate = 5;
+                break;
+            case SongSelectInputDasRate.Medium:
+                InputDasRouter.DasRate = 10;
+                break;
+            case SongSelectInputDasRate.Fast:
+                InputDasRouter.DasRate = 20;
+                break;
+        }
     }
 
     // Start is called before the first frame update
@@ -243,8 +255,8 @@ public class SongSelectManager : ScreenManager
                 PlaySfxForPlayer(SoundEvent.SelectionCancelled, inputEvent.Player);
                 SceneTransition(GameScene.PlayerJoin);
                 break;
-                case InputAction.X:
-                    ToggleSongFavourite(inputEvent.Player); 
+            case InputAction.X:
+                ToggleSongFavourite(inputEvent.Player);
                 break;
             case InputAction.Y:
                 SongSortMode = Helpers.GetNextValue(_availableSortModes, SongSortMode, 1, true);
@@ -262,7 +274,7 @@ public class SongSelectManager : ScreenManager
 
     private void ToggleSongFavourite(int slot)
     {
-        if (slot == 0) 
+        if (slot == 0)
         {
             return;
         }

@@ -28,6 +28,7 @@ public class SettingsManager : MonoBehaviour
     public string DefaultKeyboardNoteLabels = "WASD";
     public bool LrrDisplayEnabled = true;
     public HighwayNameDisplay HighwayNameDisplay = HighwayNameDisplay.SongStart;
+    public SongSelectInputDasRate SongSelectInputDasRate = SongSelectInputDasRate.Medium;
 
     [Header("Audio Settings")]
     public float MasterVolume = 0.5f;
