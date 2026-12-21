@@ -5,6 +5,7 @@ public class InputEvent
     public int Player { get; set; }
     public InputAction Action { get; set; }
     public bool IsPressed { get; set; }
+    public bool IsDas { get;set; }
 
     private static readonly Dictionary<InputAction, InputAction> _editorToGameplayActions = new()
     {

@@ -22,6 +22,7 @@ public class SongSelectManager : ScreenManager
 
     public SongList SongList;
     public SongSelectNetworkPlayerList NetworkPlayerList;
+    public InputDasRouter InputDasRouter;
 
     public Color NormalMessageColor = Color.white;
     public Color ErrorMessageColor = new Color(255, 128, 128);
@@ -63,6 +64,7 @@ public class SongSelectManager : ScreenManager
         }
 
         PlayerHighScoreListDisplay.Init();
+        InputDasRouter.Callback += OnPlayerInput;
     }
 
     // Start is called before the first frame update
@@ -210,6 +212,11 @@ public class SongSelectManager : ScreenManager
 
     public override void OnPlayerInput(InputEvent inputEvent)
     {
+        if (InputDasRouter.ShouldHandle(inputEvent))
+        {
+            InputDasRouter.OnPlayerInput(inputEvent);
+            return;
+        }
 
         if (!inputEvent.IsPressed)
         {
