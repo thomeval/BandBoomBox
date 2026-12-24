@@ -653,6 +653,10 @@ public class PlayerManager : MonoBehaviour
         {
             return false;
         }
+        if (player.AutoPlayEnabled)
+        {
+            return false;
+        }
         // Prevent players from boosting their high scores using Ally Boosts provided by Autoplay players.
         if (player.ProfileData.AllyBoostMode != AllyBoostMode.Off && AnyPlayerAutoPlayEnabled)
         {
