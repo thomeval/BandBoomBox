@@ -535,6 +535,7 @@ MonoBehaviour:
   ExplanationTextColor: {r: 1, g: 1, b: 1, a: 1}
   _selectedIndex: 0
   CancelMenuAction: BackToMainOptions
+  TurboButtonAction: 
   PlayerSlot: 0
 --- !u!1 &63989421
 GameObject:
@@ -3426,6 +3427,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 9135089701527953250, guid: 40161d6a5d5405d46b513db4fd3a78e8, type: 3}
   m_PrefabInstance: {fileID: 1063569935}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &625738257 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8769025611189137628, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+  m_PrefabInstance: {fileID: 1927682343}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &629830190
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5414,6 +5426,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 40161d6a5d5405d46b513db4fd3a78e8, type: 3}
+--- !u!224 &1264114676 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 7709843297743128842, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+  m_PrefabInstance: {fileID: 1927682343}
+  m_PrefabAsset: {fileID: 0}
 --- !u!114 &1265003261 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8769025611189137628, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
@@ -5805,6 +5822,7 @@ MonoBehaviour:
   ExplanationTextColor: {r: 1, g: 1, b: 1, a: 1}
   _selectedIndex: 0
   CancelMenuAction: BackToMainOptions
+  TurboButtonAction: 
   PlayerSlot: 0
 --- !u!114 &1320730095
 MonoBehaviour:
@@ -5896,6 +5914,7 @@ MonoBehaviour:
   TxtDefaultKeyboardNoteLabels: {fileID: 145816128}
   TxtShowLrr: {fileID: 6983411}
   TxtHighwayNameDisplay: {fileID: 1331834072}
+  TxtSongSelectInputDasRate: {fileID: 625738257}
   TxtAudioLatency: {fileID: 1680879978}
   TxtMasterVolume: {fileID: 4749156317888130412}
   TxtGameplaySfxVolume: {fileID: 553649689}
@@ -8242,6 +8261,124 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1898039943}
   m_CullTransparentMesh: 1
+--- !u!1001 &1927682343
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2072778706}
+    m_Modifications:
+    - target: {fileID: 245703775061672570, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_Name
+      value: Mit-SongSelectDasSpeed
+      objectReference: {fileID: 0}
+    - target: {fileID: 3477503679798236943, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_Name
+      value: Miv-SongSelectDasSpeed
+      objectReference: {fileID: 0}
+    - target: {fileID: 4854573089388177270, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: Text
+      value: Song Select DAS Speed
+      objectReference: {fileID: 0}
+    - target: {fileID: 4854573089388177270, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: Explanation
+      value: This adjusts how quickly the Song List in the Song Select Screen should
+        scroll when a direction is held down.
+      objectReference: {fileID: 0}
+    - target: {fileID: 5376083206506407337, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_Text
+      value: Song Select DAS Speed
+      objectReference: {fileID: 0}
+    - target: {fileID: 7709843297743128842, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7709843297743128842, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7709843297743128842, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7709843297743128842, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7709843297743128842, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7709843297743128842, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7709843297743128842, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7709843297743128842, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 1250
+      objectReference: {fileID: 0}
+    - target: {fileID: 7709843297743128842, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 60
+      objectReference: {fileID: 0}
+    - target: {fileID: 7709843297743128842, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7709843297743128842, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7709843297743128842, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7709843297743128842, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7709843297743128842, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7709843297743128842, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7709843297743128842, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7709843297743128842, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 680
+      objectReference: {fileID: 0}
+    - target: {fileID: 7709843297743128842, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -210
+      objectReference: {fileID: 0}
+    - target: {fileID: 7709843297743128842, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7709843297743128842, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7709843297743128842, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 4b9876e945adc044187f40c31c5379f2, type: 3}
 --- !u!1001 &2009380051
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8502,6 +8639,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1923562750085487377, guid: 512378adc8e68f540b09378e9117109b, type: 3}
       insertIndex: -1
       addedObject: {fileID: 461184649}
+    - targetCorrespondingSourceObject: {fileID: 1923562750085487377, guid: 512378adc8e68f540b09378e9117109b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1264114676}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 512378adc8e68f540b09378e9117109b, type: 3}
 --- !u!224 &2072778704 stripped
@@ -9034,6 +9174,7 @@ MonoBehaviour:
   ExplanationTextColor: {r: 1, g: 1, b: 1, a: 1}
   _selectedIndex: 0
   CancelMenuAction: BackToMainOptions
+  TurboButtonAction: 
   PlayerSlot: 0
 --- !u!223 &2425604231808967565
 Canvas:

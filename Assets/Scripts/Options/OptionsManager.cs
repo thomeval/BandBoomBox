@@ -16,6 +16,7 @@ public class OptionsManager : ScreenManager
     public Text TxtDefaultKeyboardNoteLabels;
     public Text TxtShowLrr;
     public Text TxtHighwayNameDisplay;
+    public Text TxtSongSelectInputDasRate;
 
     [Header("Audio")]
     public Text TxtAudioLatency;
@@ -43,12 +44,12 @@ public class OptionsManager : ScreenManager
 
     private readonly FullScreenMode[] _fullScreenModeChoices =
         {FullScreenMode.Windowed, FullScreenMode.FullScreenWindow, FullScreenMode.ExclusiveFullScreen};
+    
     void Awake()
     {
         FindCoreManager();
     }
 
-    // Start is called before the first frame update
     void Start()
     {
         SetActiveMenu("MainOptions");
@@ -70,6 +71,7 @@ public class OptionsManager : ScreenManager
         TxtDefaultKeyboardNoteLabels.text = settings.DefaultKeyboardNoteLabels;
         TxtShowLrr.text = settings.LrrDisplayEnabled ? "On" : "Off";
         TxtHighwayNameDisplay.text = settings.HighwayNameDisplay.ToString();
+        TxtSongSelectInputDasRate.text = settings.SongSelectInputDasRate.ToString();
         TxtAudioLatency.text = $"{settings.AudioLatency * 1000:F0} ms";
         TxtMasterVolume.text = $"{settings.MasterVolume:P0}";
         TxtGameplaySfxVolume.text = $"{settings.GameplaySfxVolume:P0}";
@@ -129,6 +131,9 @@ public class OptionsManager : ScreenManager
                 break;
             case "Show Player Names During Gameplay":
                 settings.HighwayNameDisplay = Helpers.GetNextEnumValue(settings.HighwayNameDisplay, delta, true);
+                break;
+                case "Song Select DAS Speed":
+                settings.SongSelectInputDasRate = Helpers.GetNextEnumValue(settings.SongSelectInputDasRate, delta, true);
                 break;
             case "Master Volume":
                 AddToOption(ref settings.MasterVolume, VOLUME_CHANGE_TICK * delta, 0.0f, 1.0f);
